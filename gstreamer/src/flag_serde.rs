@@ -197,7 +197,13 @@ mod tests {
             }
         }
         #[cfg(feature = "v1_20")]
-        check_serialize!(crate::GapFlags::all(), "\"data\"");
+        cfg_if::cfg_if! {
+            if #[cfg(feature = "v1_30")] {
+                check_serialize!(crate::GapFlags::all(), "\"missing-data+drain\"");
+            } else {
+                check_serialize!(crate::GapFlags::all(), "\"missing-data\"");
+            }
+        }
         check_serialize!(
             crate::MemoryFlags::all(),
             concat!(
@@ -414,7 +420,21 @@ mod tests {
             }
         }
         #[cfg(feature = "v1_20")]
-        check_deserialize!(crate::GapFlags, crate::GapFlags::all(), "\"data\"");
+        cfg_if::cfg_if! {
+            if #[cfg(feature = "v1_30")] {
+                check_deserialize!(
+                    crate::GapFlags,
+                    crate::GapFlags::all(),
+                    "\"missing-data+drain\""
+                );
+            } else {
+                check_deserialize!(
+                    crate::GapFlags,
+                    crate::GapFlags::all(),
+                    "\"missing-data\""
+                );
+            }
+        }
         check_deserialize!(
             crate::MemoryFlags,
             crate::MemoryFlags::all(),
