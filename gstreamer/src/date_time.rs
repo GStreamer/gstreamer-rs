@@ -458,8 +458,7 @@ impl cmp::PartialOrd for DateTime {
 
 impl cmp::PartialEq for DateTime {
     fn eq(&self, other: &Self) -> bool {
-        self.partial_cmp(other)
-            .map_or_else(|| false, |cmp| cmp == cmp::Ordering::Equal)
+        self.partial_cmp(other) == Some(cmp::Ordering::Equal)
     }
 }
 
