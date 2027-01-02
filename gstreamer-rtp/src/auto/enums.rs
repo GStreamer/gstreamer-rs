@@ -20,6 +20,10 @@ pub enum RTCPFBType {
     RtpfbTypeTmmbn,
     #[doc(alias = "GST_RTCP_RTPFB_TYPE_RTCP_SR_REQ")]
     RtpfbTypeRtcpSrReq,
+    #[cfg(feature = "v1_30")]
+    #[cfg_attr(docsrs, doc(cfg(feature = "v1_30")))]
+    #[doc(alias = "GST_RTCP_RTPFB_TYPE_CCFB")]
+    RtpfbTypeCcfb,
     #[doc(alias = "GST_RTCP_RTPFB_TYPE_TWCC")]
     RtpfbTypeTwcc,
     #[doc(alias = "GST_RTCP_PSFB_TYPE_SLI")]
@@ -44,6 +48,8 @@ impl IntoGlib for RTCPFBType {
             Self::RtpfbTypeTmmbr => ffi::GST_RTCP_RTPFB_TYPE_TMMBR,
             Self::RtpfbTypeTmmbn => ffi::GST_RTCP_RTPFB_TYPE_TMMBN,
             Self::RtpfbTypeRtcpSrReq => ffi::GST_RTCP_RTPFB_TYPE_RTCP_SR_REQ,
+            #[cfg(feature = "v1_30")]
+            Self::RtpfbTypeCcfb => ffi::GST_RTCP_RTPFB_TYPE_CCFB,
             Self::RtpfbTypeTwcc => ffi::GST_RTCP_RTPFB_TYPE_TWCC,
             Self::PsfbTypeSli => ffi::GST_RTCP_PSFB_TYPE_SLI,
             Self::PsfbTypeTstn => ffi::GST_RTCP_PSFB_TYPE_TSTN,
@@ -65,6 +71,8 @@ impl FromGlib<ffi::GstRTCPFBType> for RTCPFBType {
             ffi::GST_RTCP_RTPFB_TYPE_TMMBR => Self::RtpfbTypeTmmbr,
             ffi::GST_RTCP_RTPFB_TYPE_TMMBN => Self::RtpfbTypeTmmbn,
             ffi::GST_RTCP_RTPFB_TYPE_RTCP_SR_REQ => Self::RtpfbTypeRtcpSrReq,
+            #[cfg(feature = "v1_30")]
+            ffi::GST_RTCP_RTPFB_TYPE_CCFB => Self::RtpfbTypeCcfb,
             ffi::GST_RTCP_RTPFB_TYPE_TWCC => Self::RtpfbTypeTwcc,
             ffi::GST_RTCP_PSFB_TYPE_SLI => Self::PsfbTypeSli,
             ffi::GST_RTCP_PSFB_TYPE_TSTN => Self::PsfbTypeTstn,

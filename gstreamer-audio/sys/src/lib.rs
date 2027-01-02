@@ -307,7 +307,6 @@ pub union GstAudioRingBufferSpec_ABI {
 impl ::std::fmt::Debug for GstAudioRingBufferSpec_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstAudioRingBufferSpec_ABI @ {self:p}"))
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }

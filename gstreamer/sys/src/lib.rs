@@ -777,6 +777,9 @@ pub const GST_EVENT_TYPE_STICKY_FLUSHED: GstEventTypeFlags = 1073741824;
 
 pub type GstGapFlags = c_uint;
 pub const GST_GAP_FLAG_MISSING_DATA: GstGapFlags = 1;
+#[cfg(feature = "v1_30")]
+#[cfg_attr(docsrs, doc(cfg(feature = "v1_30")))]
+pub const GST_GAP_FLAG_DRAIN: GstGapFlags = 2;
 
 pub type GstLockFlags = c_uint;
 pub const GST_LOCK_FLAG_READ: GstLockFlags = 1;
@@ -1041,7 +1044,6 @@ pub union GstControlBinding_ABI {
 impl ::std::fmt::Debug for GstControlBinding_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstControlBinding_ABI @ {self:p}"))
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }
@@ -1056,8 +1058,6 @@ pub union GstPadProbeInfo_ABI {
 impl ::std::fmt::Debug for GstPadProbeInfo_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstPadProbeInfo_ABI @ {self:p}"))
-            .field("_gst_reserved", unsafe { &self._gst_reserved })
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }
@@ -1072,8 +1072,6 @@ pub union GstPadTemplate_ABI {
 impl ::std::fmt::Debug for GstPadTemplate_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstPadTemplate_ABI @ {self:p}"))
-            .field("_gst_reserved", unsafe { &self._gst_reserved })
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }
@@ -1087,10 +1085,7 @@ pub union GstPad_ABI {
 
 impl ::std::fmt::Debug for GstPad_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
-        f.debug_struct(&format!("GstPad_ABI @ {self:p}"))
-            .field("_gst_reserved", unsafe { &self._gst_reserved })
-            .field("abi", unsafe { &self.abi })
-            .finish()
+        f.debug_struct(&format!("GstPad_ABI @ {self:p}")).finish()
     }
 }
 
@@ -1112,15 +1107,6 @@ pub union GstTraceValue {
 impl ::std::fmt::Debug for GstTraceValue {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstTraceValue @ {self:p}"))
-            .field("v_boolean", unsafe { &self.v_boolean })
-            .field("v_int", unsafe { &self.v_int })
-            .field("v_uint", unsafe { &self.v_uint })
-            .field("v_int64", unsafe { &self.v_int64 })
-            .field("v_uint64", unsafe { &self.v_uint64 })
-            .field("v_double", unsafe { &self.v_double })
-            .field("v_string", unsafe { &self.v_string })
-            .field("v_structure", unsafe { &self.v_structure })
-            .field("v_object", unsafe { &self.v_object })
             .finish()
     }
 }

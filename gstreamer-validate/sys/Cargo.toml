@@ -51,7 +51,7 @@ version = "1.29"
 name = "gstreamer_validate_sys"
 
 [build-dependencies]
-system-deps = "9"
+system-deps = "10"
 
 [dependencies]
 libc = "0.2"

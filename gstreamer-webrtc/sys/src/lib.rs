@@ -199,7 +199,6 @@ pub union GstWebRTCICECandidateStats_ABI {
 impl ::std::fmt::Debug for GstWebRTCICECandidateStats_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstWebRTCICECandidateStats_ABI @ {self:p}"))
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }

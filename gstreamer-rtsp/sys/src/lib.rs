@@ -311,9 +311,6 @@ pub union GstRTSPMessage_type_data {
 impl ::std::fmt::Debug for GstRTSPMessage_type_data {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstRTSPMessage_type_data @ {self:p}"))
-            .field("request", unsafe { &self.request })
-            .field("response", unsafe { &self.response })
-            .field("data", unsafe { &self.data })
             .finish()
     }
 }

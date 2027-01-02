@@ -893,7 +893,11 @@ bitflags! {
     #[doc(alias = "GstGapFlags")]
     pub struct GapFlags: u32 {
         #[doc(alias = "GST_GAP_FLAG_MISSING_DATA")]
-        const DATA = ffi::GST_GAP_FLAG_MISSING_DATA as _;
+        const MISSING_DATA = ffi::GST_GAP_FLAG_MISSING_DATA as _;
+        #[cfg(feature = "v1_30")]
+        #[cfg_attr(docsrs, doc(cfg(feature = "v1_30")))]
+        #[doc(alias = "GST_GAP_FLAG_DRAIN")]
+        const DRAIN = ffi::GST_GAP_FLAG_DRAIN as _;
     }
 }
 

@@ -244,8 +244,6 @@ pub union GESClipClass_ABI {
 impl ::std::fmt::Debug for GESClipClass_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GESClipClass_ABI @ {self:p}"))
-            .field("_ges_reserved", unsafe { &self._ges_reserved })
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }
@@ -260,8 +258,6 @@ pub union GESTrackElementClass_ABI {
 impl ::std::fmt::Debug for GESTrackElementClass_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GESTrackElementClass_ABI @ {self:p}"))
-            .field("_ges_reserved", unsafe { &self._ges_reserved })
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }
@@ -276,8 +272,6 @@ pub union GESVideoSourceClass_ABI {
 impl ::std::fmt::Debug for GESVideoSourceClass_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GESVideoSourceClass_ABI @ {self:p}"))
-            .field("_ges_reserved", unsafe { &self._ges_reserved })
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }

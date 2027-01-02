@@ -380,6 +380,7 @@ const RUST_CONSTANTS: &[(&str, &str)] = &[
     ("(gint) GST_RTCP_PSFB_TYPE_TSTR", "5"),
     ("(gint) GST_RTCP_PSFB_TYPE_VBCN", "7"),
     ("GST_RTCP_REDUCED_SIZE_VALID_MASK", "49400"),
+    ("(gint) GST_RTCP_RTPFB_TYPE_CCFB", "11"),
     ("(gint) GST_RTCP_RTPFB_TYPE_NACK", "1"),
     ("(gint) GST_RTCP_RTPFB_TYPE_RTCP_SR_REQ", "5"),
     ("(gint) GST_RTCP_RTPFB_TYPE_TMMBN", "4"),

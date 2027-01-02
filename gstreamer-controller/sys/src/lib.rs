@@ -55,8 +55,6 @@ pub union GstControlPoint_cache {
 impl ::std::fmt::Debug for GstControlPoint_cache {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstControlPoint_cache @ {self:p}"))
-            .field("cubic", unsafe { &self.cubic })
-            .field("cubic_monotonic", unsafe { &self.cubic_monotonic })
             .finish()
     }
 }
@@ -71,8 +69,6 @@ pub union GstDirectControlBinding_ABI {
 impl ::std::fmt::Debug for GstDirectControlBinding_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstDirectControlBinding_ABI @ {self:p}"))
-            .field("_gst_reserved", unsafe { &self._gst_reserved })
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }

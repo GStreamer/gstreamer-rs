@@ -1773,6 +1773,7 @@ const RUST_CONSTANTS: &[(&str, &str)] = &[
     ("GST_FORMAT_PERCENT_SCALE", "10000"),
     ("(gint) GST_FORMAT_TIME", "3"),
     ("(gint) GST_FORMAT_UNDEFINED", "0"),
+    ("(guint) GST_GAP_FLAG_DRAIN", "2"),
     ("(guint) GST_GAP_FLAG_MISSING_DATA", "1"),
     ("GST_GROUP_ID_INVALID", "0"),
     ("(gint) GST_ITERATOR_DONE", "0"),

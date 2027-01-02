@@ -873,7 +873,6 @@ pub union GstVideoCodecFrame_abidata {
 impl ::std::fmt::Debug for GstVideoCodecFrame_abidata {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstVideoCodecFrame_abidata @ {self:p}"))
-            .field("ABI", unsafe { &self.ABI })
             .finish()
     }
 }
@@ -888,7 +887,6 @@ pub union GstVideoInfo_ABI {
 impl ::std::fmt::Debug for GstVideoInfo_ABI {
     fn fmt(&self, f: &mut ::std::fmt::Formatter) -> ::std::fmt::Result {
         f.debug_struct(&format!("GstVideoInfo_ABI @ {self:p}"))
-            .field("abi", unsafe { &self.abi })
             .finish()
     }
 }

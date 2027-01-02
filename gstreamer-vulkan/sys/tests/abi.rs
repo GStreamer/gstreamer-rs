@@ -546,13 +546,6 @@ const RUST_LAYOUTS: &[(&str, Layout)] = &[
         },
     ),
     (
-        "GstVulkanVideoFilterClass",
-        Layout {
-            size: size_of::<GstVulkanVideoFilterClass>(),
-            alignment: align_of::<GstVulkanVideoFilterClass>(),
-        },
-    ),
-    (
         "GstVulkanWindow",
         Layout {
             size: size_of::<GstVulkanWindow>(),

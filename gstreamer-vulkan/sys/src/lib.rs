@@ -910,11 +910,12 @@ impl ::std::fmt::Debug for GstVulkanTrashListClass {
     }
 }
 
-#[derive(Copy, Clone)]
 #[repr(C)]
+#[allow(dead_code)]
 pub struct GstVulkanVideoFilterClass {
     pub parent_class: gst_base::GstBaseTransformClass,
-    pub _reserved: [gpointer; 4],
+    _truncated_record_marker: c_void,
+    // /*Ignored*/field queue_flags has incomplete type
 }
 
 impl ::std::fmt::Debug for GstVulkanVideoFilterClass {
@@ -1823,7 +1824,7 @@ unsafe extern "C" {
     #[cfg_attr(docsrs, doc(cfg(feature = "v1_30")))]
     pub fn gst_vulkan_timeline_semaphore_compare_exchange_unlocked(
         timeline: *mut GstVulkanTimelineSemaphore,
-        value: u64,
+        old_value: u64,
         new_value: u64,
     ) -> gboolean;
     #[cfg(feature = "v1_30")]
