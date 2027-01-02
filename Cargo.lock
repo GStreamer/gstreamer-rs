@@ -253,7 +253,7 @@ source = "git+https://github.com/gtk-rs/gtk-rs-core?branch=main#230bdb9d0bff74fb
 dependencies = [
  "glib-sys",
  "libc",
- "system-deps 10.0.0",
+ "system-deps",
 ]
 
 [[package]]
@@ -625,7 +625,7 @@ dependencies = [
  "pango",
  "pangocairo",
  "raw-window-handle",
- "system-deps 9.0.1",
+ "system-deps",
  "tracing",
  "tracing-subscriber",
  "uds",
@@ -835,7 +835,7 @@ dependencies = [
  "glib-sys",
  "gobject-sys",
  "libc",
- "system-deps 10.0.0",
+ "system-deps",
  "windows-sys 0.61.2",
 ]
 
@@ -892,7 +892,7 @@ version = "0.23.0-alpha"
 source = "git+https://github.com/gtk-rs/gtk-rs-core?branch=main#230bdb9d0bff74fbbfe85c50d569d6eba3d6bb59"
 dependencies = [
  "libc",
- "system-deps 10.0.0",
+ "system-deps",
 ]
 
 [[package]]
@@ -968,7 +968,7 @@ source = "git+https://github.com/gtk-rs/gtk-rs-core?branch=main#230bdb9d0bff74fb
 dependencies = [
  "glib-sys",
  "libc",
- "system-deps 10.0.0",
+ "system-deps",
 ]
 
 [[package]]
@@ -1021,7 +1021,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1047,7 +1047,7 @@ dependencies = [
  "gstreamer-video-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1076,7 +1076,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1108,7 +1108,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1134,7 +1134,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1157,7 +1157,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1181,7 +1181,7 @@ dependencies = [
  "libc",
  "pkg-config",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1206,7 +1206,7 @@ dependencies = [
  "gstreamer-video-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1237,7 +1237,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1276,7 +1276,7 @@ dependencies = [
  "gstreamer-gl-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1291,7 +1291,7 @@ dependencies = [
  "gstreamer-video-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1315,7 +1315,7 @@ dependencies = [
  "gstreamer-gl-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1339,7 +1339,7 @@ dependencies = [
  "gstreamer-gl-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1363,7 +1363,7 @@ dependencies = [
  "gstreamer-video-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1386,7 +1386,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1407,7 +1407,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1431,7 +1431,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1462,7 +1462,7 @@ dependencies = [
  "gstreamer-video-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1488,7 +1488,7 @@ dependencies = [
  "gstreamer-video-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1514,7 +1514,7 @@ dependencies = [
  "gstreamer-video-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1540,7 +1540,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1588,7 +1588,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1603,7 +1603,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1625,7 +1625,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1638,7 +1638,7 @@ dependencies = [
  "gobject-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1662,7 +1662,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1711,7 +1711,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1744,7 +1744,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1775,7 +1775,7 @@ dependencies = [
  "gstreamer-video-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1799,7 +1799,7 @@ dependencies = [
  "gstreamer-vulkan-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1823,7 +1823,7 @@ dependencies = [
  "gstreamer-vulkan-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -1848,7 +1848,7 @@ dependencies = [
  "gstreamer-sys",
  "libc",
  "shell-words",
- "system-deps 9.0.1",
+ "system-deps",
  "tempfile",
 ]
 
@@ -2676,7 +2676,7 @@ dependencies = [
  "glib-sys",
  "gobject-sys",
  "libc",
- "system-deps 10.0.0",
+ "system-deps",
 ]
 
 [[package]]
@@ -2699,7 +2699,7 @@ dependencies = [
  "glib-sys",
  "libc",
  "pango-sys",
- "system-deps 10.0.0",
+ "system-deps",
 ]
 
 [[package]]
@@ -3134,19 +3134,6 @@ dependencies = [
 
 [[package]]
 name = "system-deps"
-version = "9.0.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "db551ad38aac61d5e0343e0eeeb0163be3115c4e23b6a025959570ee0c03c67d"
-dependencies = [
- "cfg-expr",
- "heck",
- "pkg-config",
- "toml",
- "version-compare",
-]
-
-[[package]]
-name = "system-deps"
 version = "10.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3974f72a9ffbcd74f65488dca4296bf2bc1b41246e7531201a3ce046de6a539c"
@@ -3371,7 +3358,7 @@ dependencies = [
  "objc2 0.6.5",
  "objc2-app-kit 0.3.2",
  "objc2-foundation 0.3.2",
- "system-deps 9.0.1",
+ "system-deps",
  "termion",
 ]
 
